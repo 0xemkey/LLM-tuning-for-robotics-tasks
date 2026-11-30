@@ -25,9 +25,8 @@ The project currently focuses on adapting small language models to robotics-rela
 | Model | Role | Model Repository |
 |---|---|---|
 | Qwen3-0.6B | Compact model for local inference and code-generation benchmarking | [Qwen/Qwen3-0.6B](https://huggingface.co/Qwen/Qwen3-0.6B) |
-| Qwen3-1.7B | Larger compact-model comparison and experimentation | [Qwen/Qwen3-1.7B](https://huggingface.co/Qwen/Qwen3-1.7B) |
 
-The SmolLM2 model is the primary model used in the robotics DAPT pipeline. Qwen3 models are maintained as additional local research and comparison models; they are not assumed to have undergone the same DAPT procedure.
+The SmolLM2 model is the primary model used in the robotics DAPT pipeline. Qwen3-0.6B is maintained as an additional local comparison model; it is not assumed to have undergone the same DAPT procedure.
 
 ## Research Pipeline
 
