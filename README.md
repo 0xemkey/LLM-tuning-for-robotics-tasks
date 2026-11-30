@@ -1,4 +1,5 @@
-# LLM Research Workspace
+# LLM Tuning for Robotics Tasks
+A Windows + WSL research workspace for SmolLM2 robotics domain-adaptive pretraining (DAPT), HumanEval generation, and EvalPlus evaluation.
 
 A research workspace for compact language models, robotics-domain adaptation, and code-generation evaluation.
 
