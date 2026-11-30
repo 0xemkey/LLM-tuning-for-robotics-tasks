@@ -1,4 +1,4 @@
-﻿name: llm-research
+name: llm-research
 channels:
   - defaults
   - conda-forge
@@ -122,4 +122,3 @@ dependencies:
       - urllib3==2.8.0
       - wget==3.2
       - xxhash==4.1.0
-prefix: C:\Users\mehme\miniforge3\envs\llm-research

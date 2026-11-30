@@ -92,3 +92,6 @@ dist/
 /environment/wsl/wsl_inventory.txt
 /environment/wsl/evalplus_env_discovery.txt
 /environment/wsl/evalplus_env_path.txt
+
+# Machine-specific local configuration
+/configs/paths.local.json

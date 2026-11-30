@@ -1,4 +1,4 @@
-﻿name: base
+name: base
 channels:
   - conda-forge
   - defaults
@@ -197,4 +197,3 @@ dependencies:
       - xxhash==4.1.0
       - yt-dlp==2026.10.26
       - zipp==4.1.0
-prefix: C:\Users\mehme\miniforge3

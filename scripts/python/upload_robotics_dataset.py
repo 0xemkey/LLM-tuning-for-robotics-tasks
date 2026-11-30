@@ -3,7 +3,14 @@ import argparse
 import hashlib
 import json
 from datetime import datetime, timezone
+import sys
 from pathlib import Path
+
+REPO_ROOT = Path(__file__).resolve().parents[2]
+sys.path.insert(0, str(REPO_ROOT / "src"))
+
+from llm_research.paths import get_path
+
 from io import BytesIO
 
 from huggingface_hub import HfApi
@@ -13,10 +20,8 @@ from huggingface_hub import HfApi
 # CONFIGURATION
 # --------------------------------------------------
 
-DATASET_DIR = Path(
-    r"C:\Users\mehme\Desktop\local-coding-assistant"
-    r"\robotics_dataset_builder\data\dapt\robotics_simulation"
-)
+DATASET_DIR = get_path("windows", "raw_dataset")
+
 
 FILES_TO_UPLOAD = [
     "train.jsonl",

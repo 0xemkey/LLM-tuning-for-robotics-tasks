@@ -1,7 +1,14 @@
 
 import json
 import inspect
+import sys
 from pathlib import Path
+
+REPO_ROOT = Path(__file__).resolve().parents[2]
+sys.path.insert(0, str(REPO_ROOT / "src"))
+
+from llm_research.paths import get_path
+
 
 import torch
 from datasets import load_from_disk
@@ -18,19 +25,10 @@ from peft import LoraConfig, get_peft_model
 # PATHS
 # ============================================================
 
-BASE_DIR = Path(r"C:\Users\mehme")
+MODEL_DIR = get_path("windows", "base_model")
+DATASET_DIR = get_path("windows", "tokenized_dataset")
+OUTPUT_DIR = get_path("windows", "robotics_dapt_output")
 
-MODEL_DIR = BASE_DIR / "SmolLM2-360M-Instruct"
-
-DATASET_DIR = (
-    BASE_DIR / "projects" / "llm-research"
-    / "data" / "smollm2_robotics_tokenized"
-)
-
-OUTPUT_DIR = (
-    BASE_DIR / "projects" / "llm-research"
-    / "outputs" / "smollm2-360m-robotics-dapt"
-)
 
 
 # ============================================================
@@ -344,7 +342,7 @@ def main():
     # Save adapter
     # --------------------------------------------------------
 
-    final_dir = OUTPUT_DIR / "final_adapter"
+    final_dir = get_path("windows", "robotics_dapt_adapter")
 
     print("\nSaving LoRA adapter...")
 

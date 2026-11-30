@@ -1,7 +1,14 @@
 
 import json
 import hashlib
+import sys
 from pathlib import Path
+
+REPO_ROOT = Path(__file__).resolve().parents[2]
+sys.path.insert(0, str(REPO_ROOT / "src"))
+
+from llm_research.paths import get_path
+
 from collections import Counter
 
 from datasets import Dataset, DatasetDict
@@ -12,30 +19,10 @@ from transformers import AutoTokenizer
 # PATHS
 # --------------------------------------------------
 
-BASE_DIR = Path(r"C:\Users\mehme")
+DATASET_DIR = get_path("windows", "raw_dataset")
+MODEL_DIR = get_path("windows", "base_model")
+OUTPUT_DIR = get_path("windows", "tokenized_dataset")
 
-DATASET_DIR = (
-    BASE_DIR
-    / "Desktop"
-    / "local-coding-assistant"
-    / "robotics_dataset_builder"
-    / "data"
-    / "dapt"
-    / "robotics_simulation"
-)
-
-MODEL_DIR = BASE_DIR / "SmolLM2-360M-Instruct"
-
-OUTPUT_DIR = (
-    BASE_DIR
-    / "projects"
-    / "llm-research"
-    / "data"
-    / "smollm2_robotics_tokenized"
-)
-
-
-# --------------------------------------------------
 # CONFIGURATION
 # --------------------------------------------------
 
