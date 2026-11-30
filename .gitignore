@@ -1,0 +1,94 @@
+﻿
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+.conda/
+
+# Local caches and temporary files
+.cache/
+*.log
+*.tmp
+*.bak
+*.swp
+.DS_Store
+Thumbs.db
+
+# Models and checkpoints
+models/
+checkpoints/
+*.safetensors
+*.onnx
+*.pt
+*.pth
+*.bin
+*.gguf
+*.ckpt
+*.model
+
+# Datasets and generated data
+data/
+datasets/
+*.parquet
+*.arrow
+*.tfrecord
+*.tfrecords
+*.h5
+*.hdf5
+*.db3
+*.bag
+*.mcap
+
+# Benchmark outputs
+results/
+runs/
+wandb/
+.tensorboard/
+
+# Build artifacts
+build/
+dist/
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Editor / OS
+.vscode/
+.idea/
+
+# Local backup files
+.gitignore.backup_*
+
+# Local archives
+/archive/
+
+# Legacy downloaded scripts
+/scripts/archive/downloads_legacy/
+
+# Migration and recovery records
+/reports/migration/
+
+# Local script backups
+*.backup
+*.backup_*
+
+# Machine-specific environment snapshots
+/environment/windows/windows_environment.txt
+/environment/windows/git_status_before_migration.txt
+/environment/windows/pip_freeze*
+/environment/windows/python_executable.txt
+/environment/windows/python_version.stderr.txt
+/environment/windows/torch_cuda_check*
+/environment/wsl/wsl_inventory.txt
+/environment/wsl/evalplus_env_discovery.txt
+/environment/wsl/evalplus_env_path.txt

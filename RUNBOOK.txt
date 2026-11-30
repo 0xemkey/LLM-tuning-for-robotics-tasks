@@ -1,0 +1,41 @@
+﻿LLM RESEARCH - RUNBOOK
+======================
+
+MIGRATION
+---------
+This migration copies files into a new sibling folder. It does not delete, rename, or modify the original project.
+Default target:
+  %USERPROFILE%\projects\llm-research-reorganized
+
+WINDOWS / MODEL GENERATION
+--------------------------
+Use the Windows Miniforge environment that has the required torch/transformers/evalplus packages.
+Check environment first:
+  python --version
+  python -c "import torch; print(torch.__version__); print(torch.cuda.is_available()); print(torch.cuda.get_device_name(0) if torch.cuda.is_available() else 'no CUDA')"
+
+Python source scripts are in scripts\python. Inspect their MODEL_PATH, OUTPUT_DIR, and result paths before running: old absolute paths may need updating to the new repository root.
+
+EVALPLUS FROM POWERSHELL
+------------------------
+  .\scripts\windows\evaluate_evalplus.ps1 -Samples .\results\humaneval\base\pass10_attempt\SmolLM2-360M-Instruct_hf_temp_0.8_clean_pass10.jsonl -Dataset humaneval -Parallel 4
+
+Equivalent WSL environment:
+  /home/mehmet/evalplus-env
+  EvalPlus version at discovery: 0.3.1
+
+CURRENT BASE PASS@10 SAMPLE FILES
+---------------------------------
+The raw 1657-record file is retained as historical evidence. The clean file has 1640 records (10 per each of 164 HumanEval tasks):
+  results\humaneval\base\pass10_attempt\SmolLM2-360M-Instruct_hf_temp_0.8_clean_pass10.jsonl
+
+Do not treat the interrupted Robotics-DAPT Pass@10 run as a completed benchmark. Preserve partial outputs separately until inspected.
+
+SAFETY / REPRODUCIBILITY
+------------------------
+- Original source folders are retained unchanged.
+- Historical result folders are kept separate; no result files are merged or overwritten.
+- Model weights, Arrow datasets, checkpoints, and JSONL results are excluded from Git by default.
+- Do not run git clean, recursive delete, or bulk move commands as part of this migration.
+- Verify SHA-256 values in reports\migration\sha256_manifest.csv before archiving the old workspace.
+- Existing WSL EvalPlus environment is not moved.

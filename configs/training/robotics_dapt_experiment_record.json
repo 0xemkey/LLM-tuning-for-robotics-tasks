@@ -1,0 +1,23 @@
+﻿{
+  "record_type": "experiment_reference_not_a_runnable_training_config",
+  "base_model": "SmolLM2-360M-Instruct",
+  "method": "LoRA domain-adaptive pretraining",
+  "epochs": 3,
+  "learning_rate": 0.0001,
+  "max_sequence_length": 512,
+  "gradient_checkpointing": true,
+  "lora": {
+    "r": 8,
+    "alpha": 16,
+    "dropout": 0.05,
+    "target_modules": ["q_proj", "k_proj", "v_proj", "o_proj"]
+  },
+  "dataset_summary": {
+    "train_documents": 99,
+    "validation_documents": 79,
+    "text_segments": 178,
+    "train_tokens": 219419,
+    "validation_tokens": 151290
+  },
+  "note": "Historical experiment settings from the project record. Verify train_smollm_dapt.py before treating this as an executable config."
+}

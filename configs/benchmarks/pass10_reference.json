@@ -1,0 +1,13 @@
+﻿{
+  "base_pass10_reference": {
+    "dataset": "humaneval",
+    "samples_per_task": 10,
+    "temperature": 0.8,
+    "seed": 20261128,
+    "max_new_tokens": 256,
+    "batch_size": 1,
+    "dtype": "float16",
+    "backend": "hf"
+  },
+  "note": "Reference settings from the completed Base generation run; verify the benchmark script before reusing. Robotics-DAPT run was interrupted and has no completed Pass@10 result."
+}

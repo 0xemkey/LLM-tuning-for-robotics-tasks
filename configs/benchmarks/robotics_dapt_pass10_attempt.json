@@ -1,0 +1,15 @@
+﻿{
+  "status": "interrupted_not_a_completed_benchmark",
+  "dataset": "humaneval",
+  "samples_per_task": 10,
+  "temperature": 0.8,
+  "seed": 20261128,
+  "max_new_tokens": 256,
+  "batch_size": 1,
+  "dtype": "float16",
+  "backend": "hf",
+  "device": "cuda:0",
+  "termination": "KeyboardInterrupt",
+  "metrics": null,
+  "note": "The run was stopped before completion. Do not report Pass@10 for this attempt. Preserve partial output for diagnosis only."
+}

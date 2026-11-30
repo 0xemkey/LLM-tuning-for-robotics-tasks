@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "windows": {
+    "repository_root": ".",
+    "base_model": "models/base/SmolLM2-360M-Instruct",
+    "robotics_dapt_merged": "models/robotics_dapt/merged",
+    "robotics_dapt_adapter": "models/robotics_dapt/adapter",
+    "tokenized_dataset": "data/processed/smollm2_robotics_tokenized"
+  },
+  "wsl": {
+    "evalplus_environment": null,
+    "repository_mount": null
+  }
+}
